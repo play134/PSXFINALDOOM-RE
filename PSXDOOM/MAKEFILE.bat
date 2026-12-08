@@ -44,6 +44,8 @@ set PSYQ_PATH=C:\psyq\bin
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/psx_file.obj  psx_file.c
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/z_zone.obj  z_zone.c
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/psxmain.obj  psxmain.c
+	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/psxnet.obj  psxnet.c
+	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/psxnet_sio.obj  psxnet_sio.c
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/l_main.obj  l_main.c
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/t_main.obj  t_main.c
 	ccpsx -comments-c++ -Wreturn-type -c -O2 -g -o obj/m_main.obj  m_main.c

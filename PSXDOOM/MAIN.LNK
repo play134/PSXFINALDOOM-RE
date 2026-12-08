@@ -52,6 +52,8 @@ bss	group	bss			; main data group
 	include	"obj\psx_file.obj"
 	include	"obj\z_zone.obj"
 	include	"obj\psxmain.obj"
+	include	"obj\psxnet.obj"
+	include	"obj\psxnet_sio.obj"
 	;include	"obj\psxmain_mip.obj" ;//-----MIPS
 	include	"obj\l_main.obj"
 	include	"obj\t_main.obj"

@@ -991,6 +991,13 @@ extern unsigned int DefaultConfiguration[8];
 extern unsigned int ActualConfiguration[10];
 extern unsigned int NewConfiguration[10];
 
+/* 1 = latency tolerant netcode (psxnet.c, SIO1 driver, works through netbridge.py)
+   0 = original libcomb lockstep */
+#ifndef NET_TOLERANT
+#define NET_TOLERANT 1
+#endif
+void Net_LoopEnd(void);
+
 void Link_Conection(void);
 boolean Update_Conection(void);
 void Sync_Data_Transmission(void);

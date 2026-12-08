@@ -1,0 +1,27 @@
+# --- Arquivos do jogo (copyright) - nunca publicar ---
+PSXDOOM/GAME/CD/
+PSXDOOM/GAME/*.bin
+PSXDOOM/GAME/*.cue
+PSXDOOM/GAME/*.exe
+*.iso
+*.img
+*.WAD
+*.LMP
+*.RAW
+*.md
+
+# --- Saida de build ---
+PSXDOOM/obj/
+PSXDOOM/asm/
+PSXDOOM/main.cpe
+PSXDOOM/main.exe
+PSXDOOM/main.map
+PSXDOOM/main.sym
+
+# --- Python / backups ---
+__pycache__/
+*.pyc
+*.bak*
+
+# --- Listagens locais do disco ---
+PSXDOOM/GAME/doom*.txt
