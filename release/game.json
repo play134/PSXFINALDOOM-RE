@@ -1,0 +1,8 @@
+{
+ "title": "PSXFINALDOOM-NET",
+ "disc": "Final Doom (USA), SLUS-00331, formato Redump (.bin/.cue)",
+ "boot": "SLUS_003.31",
+ "replaced": "PSXDOOM/ABIN/PSXDOOM.EXE",
+ "xml": "PSXDOOMCD.xml",
+ "out_folder": "Final Doom (USA) (PSXFINALDOOM-NET)"
+}

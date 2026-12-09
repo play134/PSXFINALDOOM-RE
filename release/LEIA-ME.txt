@@ -1,0 +1,15 @@
+PSXFINALDOOM-NET - Final Doom (USA) com netcode tolerante a latencia (PS1)
+
+Voce precisa do seu proprio CD: Final Doom (USA), SLUS-00331, em .bin/.cue
+(Redump, com um .bin por faixa, ou um .bin unico). Este pacote nao contem arquivos do jogo.
+
+COMO APLICAR (Windows)
+  1. Arraste o .cue do jogo para cima do PSXFINALDOOM-NET-patcher.exe.
+  2. O patcher confere o CD, troca o executavel pela versao netplay e remonta o CD.
+  3. O CD novo fica numa pasta ao lado do original. O original nao e alterado.
+
+Precisa de cerca de 2 GB livres na pasta do jogo durante a montagem.
+
+COMO JOGAR ONLINE
+  Netbridge, fiacao e emulador: README do repositorio
+  https://github.com/play134/PSXFINALDOOM-RE/tree/netplay

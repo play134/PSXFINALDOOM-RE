@@ -1,0 +1,29 @@
+# Ao enviar uma tag v* (ex.: git tag v1.0 && git push origin v1.0), gera o patcher .exe
+# com release/payload embutido e publica o release.
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --console --name PSXFINALDOOM-NET-patcher --add-data "release/payload;payload" release/patcher.py
+      - name: Pacote
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory pkg | Out-Null
+          Copy-Item dist/PSXFINALDOOM-NET-patcher.exe, release/LEIA-ME.txt pkg/
+          Compress-Archive pkg/* "PSXFINALDOOM-NET-${{ github.ref_name }}.zip"
+      - uses: softprops/action-gh-release@v2
+        with:
+          name: PSXFINALDOOM-NET ${{ github.ref_name }}
+          body_path: release/LEIA-ME.txt
+          files: PSXFINALDOOM-NET-${{ github.ref_name }}.zip

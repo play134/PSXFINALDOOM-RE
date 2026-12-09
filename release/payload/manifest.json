@@ -1,0 +1,711 @@
+{
+ "title": "PSXFINALDOOM-NET",
+ "version": "v1.0",
+ "disc": "Final Doom (USA), SLUS-00331, formato Redump (.bin/.cue)",
+ "boot": "SLUS_003.31",
+ "boot_sha256": "533ceb0aafe4f9120aef837df35ccd7e1f262db1b308105ac7cdf9c3109b1657",
+ "out_folder": "Final Doom (USA) (PSXFINALDOOM-NET)",
+ "mkpsxiso_args": [
+  "-y",
+  "-makeabs",
+  "-lba2",
+  "doom.txt",
+  "-lba",
+  "doom_.txt",
+  "PSXDOOMCD.xml"
+ ],
+ "abs_sha256": {
+  "PSXCDABS.C": "ebfd0cde5a58838975f73aa4efe9d2d9817513226c8d343db5f9957e245d959c",
+  "PSXCDABS.H": "24025b049c74d9127248c5c40e2cfef67d9b7053a2c247758f378292346b6b8e"
+ },
+ "image_files": [
+  "PSXDOOM.bin",
+  "PSXDOOM.cue"
+ ],
+ "files": {
+  "SYSTEM.CNF": {
+   "size": 68,
+   "sha256": "15303537de37377d3e27ba7ff78957cc36083eccd9b8ad8563f5763ff6791b8d"
+  },
+  "SLUS_003.31": {
+   "size": 913408,
+   "sha256": "533ceb0aafe4f9120aef837df35ccd7e1f262db1b308105ac7cdf9c3109b1657"
+  },
+  "PSXDOOM/ABIN/DEMO1.LMP": {
+   "size": 16384,
+   "sha256": "85b1d65a0c5909354fe9aa0400b2d0ecec0254a4e4cd7cdfbebf5a24838cc41a"
+  },
+  "PSXDOOM/ABIN/DEMO2.LMP": {
+   "size": 16384,
+   "sha256": "ea91006d68c8cf2a4b7dfd4e16768f42c929557cab7c0c0279db6c7f6a7e6dbc"
+  },
+  "PSXDOOM/ABIN/MOVIE.STR": {
+   "size": 3387200,
+   "sha256": null
+  },
+  "PSXDOOM/ABIN/PSXDOOM.WAD": {
+   "size": 5136600,
+   "sha256": "8a4a37b60cbeee7dc922cf0ca610d5f7208f1f6e107637555ad40e9be7130765"
+  },
+  "PSXDOOM/CDAUDIO/COMPLETE.RAW": {
+   "size": 36364272,
+   "sha256": null
+  },
+  "PSXDOOM/CDAUDIO/CREDITS.RAW": {
+   "size": 41639808,
+   "sha256": null
+  },
+  "PSXDOOM/CDAUDIO/DMSELECT.RAW": {
+   "size": 20448288,
+   "sha256": null
+  },
+  "PSXDOOM/CDAUDIO/DOOMMAIN.RAW": {
+   "size": 33384288,
+   "sha256": null
+  },
+  "PSXDOOM/CDAUDIO/DOOMRAVE.RAW": {
+   "size": 22583904,
+   "sha256": null
+  },
+  "PSXDOOM/CDAUDIO/FINALE2.RAW": {
+   "size": 40308576,
+   "sha256": null
+  },
+  "PSXDOOM/MAPDIR0/MAP01.ROM": {
+   "size": 85868,
+   "sha256": "dcf6214d203141b100e252a121f545ab76d14887b88615cbeb91e376c2989cea"
+  },
+  "PSXDOOM/MAPDIR0/MAP02.ROM": {
+   "size": 67988,
+   "sha256": "c872b6fa9f2747bb77b826c20859381f577d6e6d263a6be7a8be859ed6f8bf7b"
+  },
+  "PSXDOOM/MAPDIR0/MAP03.ROM": {
+   "size": 78404,
+   "sha256": "bcabc3318416d1c9bd0ce53671401406c1ce26bd5b8b3d8fe60814ae2a279eda"
+  },
+  "PSXDOOM/MAPDIR0/MAP04.ROM": {
+   "size": 51376,
+   "sha256": "10203e71a44b28f4a33316e8925de08fbdb176da3e638f7d659f291f63ba5b66"
+  },
+  "PSXDOOM/MAPDIR0/MAP05.ROM": {
+   "size": 75840,
+   "sha256": "3ac55bb6e0eb2732de6cfa14ccb9e99b48b48b0f8f39a69970d3d1706a303d8d"
+  },
+  "PSXDOOM/MAPDIR0/MAP06.ROM": {
+   "size": 51724,
+   "sha256": "f95ff060169b4ebe98f230358661adbeda4e76ae14647de3a518d36d5e0dd8bb"
+  },
+  "PSXDOOM/MAPDIR0/MAP07.ROM": {
+   "size": 99460,
+   "sha256": "f1ebf59c304b26cb164623d8b218d3c4af2849bea2a0598b75643a11654c2168"
+  },
+  "PSXDOOM/MAPDIR0/MAP08.ROM": {
+   "size": 86356,
+   "sha256": "a3c7162e6640ab661f9449f6510e49b7d0ad15d95926e310729213b119d53756"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR01.IMG": {
+   "size": 686056,
+   "sha256": "f314231881acf93353d32c798fb065e26c5ee312d557872dc92ef88fcb82c592"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR02.IMG": {
+   "size": 732792,
+   "sha256": "98e1a13a971d7053bfedcd593ef464d3a800ac89ffd552af817b99fd906c9ca3"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR03.IMG": {
+   "size": 716652,
+   "sha256": "290cb5caa226405dff117b9b586a44c80c784058816accb5b174150ff0272b79"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR04.IMG": {
+   "size": 444732,
+   "sha256": "7e1a949cb49120a7ff20532f7b9af2988bd15ddea64caba066bc84436a85f654"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR05.IMG": {
+   "size": 698124,
+   "sha256": "aa0c117c1657947ede7779ae402124a97fc541e9c4b6d908b8b5bbb2700e1511"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR06.IMG": {
+   "size": 784608,
+   "sha256": "fa42a324a176d51183a6a0b675a7b6abde73fa0e9c168f0e55694dc07b11c2ec"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR07.IMG": {
+   "size": 614896,
+   "sha256": "f3a6523fcab34b71e6a048590c15c86f6b1207269a20fcb5aca56d25ad147a37"
+  },
+  "PSXDOOM/MAPDIR0/MAPSPR08.IMG": {
+   "size": 649376,
+   "sha256": "d1f86d8bfce219e1313a4bbe3355fc01556a641fca794f821f43c6ff0d4b6b05"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX01.IMG": {
+   "size": 132784,
+   "sha256": "18863da0fe2a775bcdec5cfefebe2f6579f5b0f37f24d6beb460f2ae9e7b5f76"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX02.IMG": {
+   "size": 129480,
+   "sha256": "0869045a310a94a7cfd1d8375a940a44568d862c66fd7df534a1b80ca745b5bb"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX03.IMG": {
+   "size": 136540,
+   "sha256": "e4a32419b3fd3102e0cf4e35c47af845771c0fcfcd255be7350bd1a63b7e5b38"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX04.IMG": {
+   "size": 102480,
+   "sha256": "579bd009d6c219dd2fabe37acc7fabe28390ddc2db7630a9ac46c24ae77f6f35"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX05.IMG": {
+   "size": 110356,
+   "sha256": "edeaaada2d5fb17e9e4ae2e08b7c902ca2db9556b8090052b31060af457173ac"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX06.IMG": {
+   "size": 107072,
+   "sha256": "a79ca9aa1de5a833d1471da97a99707b05aded9746aab3566bb3ed90e8189be2"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX07.IMG": {
+   "size": 124092,
+   "sha256": "25727ed520f7b44f64c2ff3b6c6211f4154734447fb8c6ab30b0eaaedd245576"
+  },
+  "PSXDOOM/MAPDIR0/MAPTEX08.IMG": {
+   "size": 117552,
+   "sha256": "b8d7e13e7af77165c25b5eb52e1551606282b893b5e7f5ba24a2d7824ef62a4d"
+  },
+  "PSXDOOM/MAPDIR1/MAP09.ROM": {
+   "size": 57568,
+   "sha256": "dde74a920c9fbc60a5a0040394edebb5451a019c97965f788f740c73a2f67445"
+  },
+  "PSXDOOM/MAPDIR1/MAP10.ROM": {
+   "size": 81988,
+   "sha256": "e1a80c1f8f5705e6a1101b97bc4d15b07920a730bc36c8347e7f893f800fbf6a"
+  },
+  "PSXDOOM/MAPDIR1/MAP11.ROM": {
+   "size": 57900,
+   "sha256": "f9402def983d088456c7c5b850cc3794f8d3178e979cfb2d1c188b3d4e88b567"
+  },
+  "PSXDOOM/MAPDIR1/MAP12.ROM": {
+   "size": 62468,
+   "sha256": "676884a530be9b9c53845ed34d7ead9b1a7be6cb6664e06011a1bbbe2a932176"
+  },
+  "PSXDOOM/MAPDIR1/MAP13.ROM": {
+   "size": 87788,
+   "sha256": "24ffa1a8f51c5455e796af30d7f80d31d3b8e207f948f8c20daec12f999d3537"
+  },
+  "PSXDOOM/MAPDIR1/MAP14.ROM": {
+   "size": 32396,
+   "sha256": "fd87d6225c605082bcdd01d60170318b9e1cf19a628cc7e8f0f8ad0b226312d9"
+  },
+  "PSXDOOM/MAPDIR1/MAP15.ROM": {
+   "size": 46772,
+   "sha256": "e5889201033090415d74b099e11a88d18714c99bc8f359b40667bc842a3ba343"
+  },
+  "PSXDOOM/MAPDIR1/MAP16.ROM": {
+   "size": 87672,
+   "sha256": "6b3c92f7fcaaed31e3e056fa7783f54ac0596738079174b06d1809b26bf0f9c1"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR09.IMG": {
+   "size": 781504,
+   "sha256": "d259dca7f096a046c8d23bbf3859c254d3cf58ebbd82b7c84bc8f564c4a73320"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR10.IMG": {
+   "size": 645684,
+   "sha256": "720ac403c312e1eccb92747b8707ee1bf7f5ebaee93dd3f209b36e8e73ff2f64"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR11.IMG": {
+   "size": 789280,
+   "sha256": "21d6ce0a3b633eab9cf907bb3670919a8b0d0d89b4b353475afb7a3ac7c1b4e3"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR12.IMG": {
+   "size": 713148,
+   "sha256": "54148de2baa1f3cfd7ff9c3baab609e7c8253e1345b00adc441350f68a2a9c05"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR13.IMG": {
+   "size": 615120,
+   "sha256": "7690689835a5a865ea4d667e693b4baaa81d34cbffc6a9690dfe13e421e887e5"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR14.IMG": {
+   "size": 856336,
+   "sha256": "14931e8beb7fdfdbe8178f3bf058cf121dd570cc3f3c1133cb33c134e8dc0be6"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR15.IMG": {
+   "size": 771696,
+   "sha256": "5411f811c49ff848076fe27e94d190f949a038fa3edac67d18f82b52c1430ad4"
+  },
+  "PSXDOOM/MAPDIR1/MAPSPR16.IMG": {
+   "size": 526456,
+   "sha256": "aab17e760eccf896c03f97c436cea6cf8ce09ac881e64b6f658e34431778bf42"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX09.IMG": {
+   "size": 118976,
+   "sha256": "9b8ab6b4d819aaa377fe894de5dd18dc515742b0f512f7154c385c886fe9ed17"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX10.IMG": {
+   "size": 120884,
+   "sha256": "38e0fce670918174c1e26b70d41ab8b5ba827fc5ff3c655a7c899bf039d7e8e0"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX11.IMG": {
+   "size": 99168,
+   "sha256": "420afa20ebc61991e32cc3a573f5c137fb90cb9579d5c2c239a4a70dc0d082fd"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX12.IMG": {
+   "size": 132384,
+   "sha256": "bbc2cc9cbb500c83ff05a4048ebd040b45d7f3a000648e59a7ada06d1592818a"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX13.IMG": {
+   "size": 133332,
+   "sha256": "01ca27b7581f6a46ddfbb2c623a247696ddad16ad7bd1f4e15b4cd03279f400e"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX14.IMG": {
+   "size": 100776,
+   "sha256": "d75fc72e42f89fe0363db2f9af3c2fb407c558e5870a44abe8f05d97fd3426fa"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX15.IMG": {
+   "size": 128900,
+   "sha256": "670a2effcbe88f0c61eb4ddbc8da2f52d0e4f83090a2e514869bd0f45d92f3fe"
+  },
+  "PSXDOOM/MAPDIR1/MAPTEX16.IMG": {
+   "size": 134756,
+   "sha256": "b9ff836599a6f523039dc52e991026911ac8dbb7942d15363f8e6ae2ef902b49"
+  },
+  "PSXDOOM/MAPDIR2/MAP17.ROM": {
+   "size": 103792,
+   "sha256": "e46bf73fbcc7c36938051abc8ced29ea0ee394b60d0162c69d10df48a287d374"
+  },
+  "PSXDOOM/MAPDIR2/MAP18.ROM": {
+   "size": 76864,
+   "sha256": "88e3eda132e5f5f6b44cfd95126ea3fe2b160a5fc8b16f0989cd88de667c0b08"
+  },
+  "PSXDOOM/MAPDIR2/MAP19.ROM": {
+   "size": 113652,
+   "sha256": "ef1b4ef6c0485167c157a322ec3e59b3611b6413c1ab5f86c8376776dde058f4"
+  },
+  "PSXDOOM/MAPDIR2/MAP20.ROM": {
+   "size": 59648,
+   "sha256": "6ead8c12075103f248d35354e7c5af6b6381ca9f989af87ebeb33559c4f0e9a0"
+  },
+  "PSXDOOM/MAPDIR2/MAP21.ROM": {
+   "size": 95884,
+   "sha256": "6973b4f2f16ea7e6320bd57d8c503fff5561c6d2d885ec707030e2fcaeb7d5cd"
+  },
+  "PSXDOOM/MAPDIR2/MAP22.ROM": {
+   "size": 62544,
+   "sha256": "87e241604c7280a6c9d8d14d0c9057b0c94f23e6ed31c1d898ba1e5d85510581"
+  },
+  "PSXDOOM/MAPDIR2/MAP23.ROM": {
+   "size": 104704,
+   "sha256": "0a97e3c3954decc4efcde2d054d340b8d325d71bf066ab72b6ee2f5fbc59647b"
+  },
+  "PSXDOOM/MAPDIR2/MAP24.ROM": {
+   "size": 72684,
+   "sha256": "07d7ad9f2a2b6083a39302f948af735c24bd168181fa448f73eaa59559cf19e4"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR17.IMG": {
+   "size": 598040,
+   "sha256": "2fc91a3e5b8e244243e88bd135f7b7586dd8c65dda3d466d5329dc4b90693b62"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR18.IMG": {
+   "size": 719768,
+   "sha256": "f9649fba841bf726a445b2596dbed3243d247033ededafd76a96c4cf12904534"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR19.IMG": {
+   "size": 487476,
+   "sha256": "1c8a9aaece53e0a87be1a3c8e445e423c86df56e84b4cc199aa3ed69810d2353"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR20.IMG": {
+   "size": 748404,
+   "sha256": "3d0fcafb0e564e80d2df92d913e4f80564cc6b7bd9ccdddc8df7c45c9bc80678"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR21.IMG": {
+   "size": 596992,
+   "sha256": "b5087a61e104e0f55e682c25afc79c0170e1ceff9fdcf4adb1804e1f63f2ba5a"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR22.IMG": {
+   "size": 809008,
+   "sha256": "76f05b4ebd557ad5ae9540a399f2b295a706024e274ef7cfe1740b7844237ede"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR23.IMG": {
+   "size": 597436,
+   "sha256": "340fbc8c0e3313a47e867cd3f7b9c444dc00b88344e00cd2a213cadabb2ab44c"
+  },
+  "PSXDOOM/MAPDIR2/MAPSPR24.IMG": {
+   "size": 649132,
+   "sha256": "aa962839fc65adb25e510b682675eaa8c9d07e39a03b38eaa22e7e5c3c197c72"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX17.IMG": {
+   "size": 118976,
+   "sha256": "ff51217ca73330f03807a68a2da71dfab0ac27044ebfe472167201a7e1e25031"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX18.IMG": {
+   "size": 111900,
+   "sha256": "e2e9d64263bfcbf631718ab5e0f51a88aacd2a32b7091b94f3d134c5cd860e47"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX19.IMG": {
+   "size": 167684,
+   "sha256": "5edcbd297e93d2f300449d451c48b5087ff9f96a6afd7530b9e74394259e5207"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX20.IMG": {
+   "size": 109696,
+   "sha256": "61fb952d30822d8299439d90079bb519875ac55f30c3e544a97e3e89bfca746f"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX21.IMG": {
+   "size": 129760,
+   "sha256": "1bf55beeb6b60231310483c3ae5d33c2cdc336cfd7883f91a6643ecea2c57c80"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX22.IMG": {
+   "size": 132596,
+   "sha256": "f36f3be5184830f749fb0e494244c7f2947ffdf77488d07be79469f29efb1fb6"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX23.IMG": {
+   "size": 161984,
+   "sha256": "6a3d2cc9b8707e1bb344d366d2f89f526f5e704e5fe3a68274cc380fd4073f65"
+  },
+  "PSXDOOM/MAPDIR2/MAPTEX24.IMG": {
+   "size": 156996,
+   "sha256": "c455c2fad364a6d41d73db4ea34acd8eb521d72a79e1aa623cc900c3478a70ac"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR32.IMG": {
+   "size": 8,
+   "sha256": "469dd76ab0066b5c3f11a3f9ff8c3de7065d77de8b10386ac2e4991e78de996e"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR31.IMG": {
+   "size": 657392,
+   "sha256": "4c0e989a1cbe38b1f866e1f8b300372b78a4d30e0fe441e04d836e29b9b9933f"
+  },
+  "PSXDOOM/MAPDIR3/MAP31.ROM": {
+   "size": 8,
+   "sha256": "469dd76ab0066b5c3f11a3f9ff8c3de7065d77de8b10386ac2e4991e78de996e"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR25.IMG": {
+   "size": 645020,
+   "sha256": "cee1aaf7e89faa6fc88d77d6b407ff6697567ecea88ca4d5582cfe75985c4427"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX27.IMG": {
+   "size": 143776,
+   "sha256": "9dd2f9238ccfa64e635dd31e2a2848bdb87b0170afa97690fd9f740392ac233f"
+  },
+  "PSXDOOM/MAPDIR3/MAP28.ROM": {
+   "size": 80656,
+   "sha256": "8ff1834ef553337aa781beb6a4901b41a42ffaffabdb31e1c2a51baff5cc4f38"
+  },
+  "PSXDOOM/MAPDIR3/MAP27.ROM": {
+   "size": 67720,
+   "sha256": "ad36041f5a966c87441edf5970d82b102ed2c6c1a6a8639b6e597c380ebb3498"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR29.IMG": {
+   "size": 835336,
+   "sha256": "8e2c12360d896d3e38a228ba01d79179a7623edee91d7d4166371496c0fcf670"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR26.IMG": {
+   "size": 713964,
+   "sha256": "69d36d31324cde463c1b4a7bba7da74d2a4c75d689456e7f654902004b76ee35"
+  },
+  "PSXDOOM/MAPDIR3/MAP30.ROM": {
+   "size": 64892,
+   "sha256": "a64fbde4706562a1e10e6943bd6346a31e3642213dbdfccfc4cb9d5c77772a24"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX25.IMG": {
+   "size": 116796,
+   "sha256": "6d93e3b91b4206f0fa8a541fc0f36d77fb95c42990a5d8515bc16c86abdff9d2"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX32.IMG": {
+   "size": 8,
+   "sha256": "469dd76ab0066b5c3f11a3f9ff8c3de7065d77de8b10386ac2e4991e78de996e"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX26.IMG": {
+   "size": 137288,
+   "sha256": "578701a803f1c1db3ef82d3a0c303720393119fb9b073253c5cbc9cad12fb10b"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR30.IMG": {
+   "size": 778648,
+   "sha256": "8726178b36f2c6e43bdac5a9f97d9100016163ee2fc02073fd5f42605411c9d4"
+  },
+  "PSXDOOM/MAPDIR3/MAP29.ROM": {
+   "size": 63044,
+   "sha256": "d74c6412b1a393bf83e38f4226a51d5ed6fce5e90ddd9c2a85bb2f8b058658b0"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX30.IMG": {
+   "size": 116360,
+   "sha256": "afb311ea3b36a5db513f23559981a4d78a86897f9170889d6e69b51877a02e75"
+  },
+  "PSXDOOM/MAPDIR3/MAP25.ROM": {
+   "size": 66776,
+   "sha256": "dafb6512c41e0e0fc807953ce593fab1f2860f923fc9377968fc2e70b67a97ca"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX28.IMG": {
+   "size": 133496,
+   "sha256": "c4f2b5e9c08e72d49fc1c3bfd067d6ade1df9db310108a05c2fb860e7c4f1373"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX31.IMG": {
+   "size": 8,
+   "sha256": "469dd76ab0066b5c3f11a3f9ff8c3de7065d77de8b10386ac2e4991e78de996e"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR27.IMG": {
+   "size": 813564,
+   "sha256": "9b04572c738ead5b60a2dc847ea9dea7bd49e9c5efc3a084332ca645d0f85420"
+  },
+  "PSXDOOM/MAPDIR3/MAP26.ROM": {
+   "size": 76200,
+   "sha256": "bf18b1be345a432be0ab1d82b7d371a0f7729c7f9c0d2398a4f6a24ba2bb2406"
+  },
+  "PSXDOOM/MAPDIR3/MAP32.ROM": {
+   "size": 8,
+   "sha256": "469dd76ab0066b5c3f11a3f9ff8c3de7065d77de8b10386ac2e4991e78de996e"
+  },
+  "PSXDOOM/MAPDIR3/MAPTEX29.IMG": {
+   "size": 128796,
+   "sha256": "b2b9da326ae1c93d0a7d8a4b1d366887cde19ceca7f963c6ee138a5c85f0821e"
+  },
+  "PSXDOOM/MAPDIR3/MAPSPR28.IMG": {
+   "size": 642416,
+   "sha256": "fef06f43c7b063ef0a7db323177a67207467ad6ec46bb6c65b5c96284184ec33"
+  },
+  "PSXDOOM/MUSIC/DOOMSFX.LCD": {
+   "size": 177104,
+   "sha256": "0eb43692b6c0bbe521bd5539b93269f560629bcb1486b41cd7de9d1b4b02db56"
+  },
+  "PSXDOOM/MUSIC/DOOMSND.WMD": {
+   "size": 104766,
+   "sha256": "c8d1284f1faf422121d7c42a92fe0b66dcba057672bb38b3f5b5647e9fcbdcff"
+  },
+  "PSXDOOM/MUSIC/MUSLEV1.LCD": {
+   "size": 61232,
+   "sha256": "edeac83b2f4a181c5b28a3a9b7f72e8c306ab6ef895a2c480d658de03a03c8ad"
+  },
+  "PSXDOOM/MUSIC/MUSLEV10.LCD": {
+   "size": 77280,
+   "sha256": "82f9629c9419575763856d13105c09aed61ac317770e26b76129005dab6ccf2a"
+  },
+  "PSXDOOM/MUSIC/MUSLEV11.LCD": {
+   "size": 103120,
+   "sha256": "73a2384d29eb8ace76e5b24e84420dcd8d55f53b97a7c56217f63c27f1596cb9"
+  },
+  "PSXDOOM/MUSIC/MUSLEV12.LCD": {
+   "size": 111968,
+   "sha256": "23136b64eaeaf5032ab6634000febef2677fd543052087150c6d1aca79030374"
+  },
+  "PSXDOOM/MUSIC/MUSLEV13.LCD": {
+   "size": 73968,
+   "sha256": "2e25774690817d20513786fb2ce125bf77dad8ae484a54c599cd278d3477ad45"
+  },
+  "PSXDOOM/MUSIC/MUSLEV14.LCD": {
+   "size": 104656,
+   "sha256": "f45cd02529a981a57cb6b8c23ff585b3a7b0e02551fa0f4de323c53f20ca5f37"
+  },
+  "PSXDOOM/MUSIC/MUSLEV15.LCD": {
+   "size": 85488,
+   "sha256": "b3108c20bd259b950807aad9f7a06348d608707a4a2d047b176e6d402c294cde"
+  },
+  "PSXDOOM/MUSIC/MUSLEV16.LCD": {
+   "size": 71008,
+   "sha256": "ddd8e2636793e95fa743c15f28570bb2bb03e829b4126b80c7ba76bebba93c0d"
+  },
+  "PSXDOOM/MUSIC/MUSLEV17.LCD": {
+   "size": 83584,
+   "sha256": "c8719a426a352145c5d674b03dceb1a9fbc2ad35fdb8954569b133e58d81ffc2"
+  },
+  "PSXDOOM/MUSIC/MUSLEV18.LCD": {
+   "size": 93136,
+   "sha256": "38ec1338620eef89d19a89bd938045d60cf951d9e0fc93f7d8d1e44bd7d6ee71"
+  },
+  "PSXDOOM/MUSIC/MUSLEV19.LCD": {
+   "size": 92528,
+   "sha256": "f2ff665fce58b2339386ab6942b6b4b92220b37913529bdfb9639ee205e9e57a"
+  },
+  "PSXDOOM/MUSIC/MUSLEV2.LCD": {
+   "size": 67280,
+   "sha256": "a6ef0abaec7abcf03668e289440b5aaef9633276e5bc6f70526552863e3c6c47"
+  },
+  "PSXDOOM/MUSIC/MUSLEV20.LCD": {
+   "size": 120992,
+   "sha256": "b5d69ce85937571c4339704e4797c0d438880c5e309d79e174a5280f7b3c0c46"
+  },
+  "PSXDOOM/MUSIC/MUSLEV3.LCD": {
+   "size": 136496,
+   "sha256": "b01831a9bd91997aabc0a86fa4ec517a2b99fc975e0eb5683e034f90417f2c25"
+  },
+  "PSXDOOM/MUSIC/MUSLEV4.LCD": {
+   "size": 103328,
+   "sha256": "d323cb81073498d6b78cfbadbc48bdec8d2a714f9c6680be1316e0db544f96de"
+  },
+  "PSXDOOM/MUSIC/MUSLEV5.LCD": {
+   "size": 116512,
+   "sha256": "d87ab8ee22c0f0907ff6cbe4948b058b6c6c826412c09c1389191f58de68901e"
+  },
+  "PSXDOOM/MUSIC/MUSLEV6.LCD": {
+   "size": 101168,
+   "sha256": "7b07cb4d66502a84a679005fe00a6662d7f2012aafdb710bc3a9eddb26722d9a"
+  },
+  "PSXDOOM/MUSIC/MUSLEV7.LCD": {
+   "size": 104528,
+   "sha256": "00c14fe3009ae242d0c37588f7102d8d61ffc4cb9da33ce6d4201aab436779e8"
+  },
+  "PSXDOOM/MUSIC/MUSLEV8.LCD": {
+   "size": 116944,
+   "sha256": "59dce18e291dfab73117857e62ebe37f5f99e4516169d1cd87fe2f39c709f1f1"
+  },
+  "PSXDOOM/MUSIC/MUSLEV9.LCD": {
+   "size": 121216,
+   "sha256": "23cb5a92069e9ceeb72b2d4f906d297d6fc6a75cbbb27c8e5a316fc4fd89bc4f"
+  },
+  "PSXDOOM/SNDMAPS1/MAP01.LCD": {
+   "size": 205024,
+   "sha256": "39cbf7b9ee716d975faa485d36aa18c7142881ba9c0ceb9cd37f20887170cfcb"
+  },
+  "PSXDOOM/SNDMAPS1/MAP02.LCD": {
+   "size": 199920,
+   "sha256": "9ddb53d8a9e0ed9518018e3fff3bcc67aa692c390810717373466b4f8ca98add"
+  },
+  "PSXDOOM/SNDMAPS1/MAP03.LCD": {
+   "size": 179056,
+   "sha256": "6539ac3811c42455f206cce59f228ef78fd42706d54fe4be0f639dfa0b01b8ae"
+  },
+  "PSXDOOM/SNDMAPS1/MAP04.LCD": {
+   "size": 111456,
+   "sha256": "f55e19422af2408cc506539e3f1b71ae9446d482fe0cebe32a764a86a61fd945"
+  },
+  "PSXDOOM/SNDMAPS1/MAP05.LCD": {
+   "size": 167280,
+   "sha256": "64c32f93d550809566e1e6bc388c57a4306f09fb2d849cccb7092f98e772dd7d"
+  },
+  "PSXDOOM/SNDMAPS1/MAP06.LCD": {
+   "size": 186336,
+   "sha256": "1121ed010f87d1d14514bb453de2ccd3dac29f8ba5b417bfe09eab61690e4067"
+  },
+  "PSXDOOM/SNDMAPS1/MAP07.LCD": {
+   "size": 181696,
+   "sha256": "f3485c88fe36ba05c0d6c4f9a590b1e2a2504a3e16d35a2d15b3f76364b2b964"
+  },
+  "PSXDOOM/SNDMAPS1/MAP08.LCD": {
+   "size": 181568,
+   "sha256": "330694dedbb697078d0052dc59fb60e41b4929eae155c6c5e2c4cb01e4f0fba3"
+  },
+  "PSXDOOM/SNDMAPS1/MAP09.LCD": {
+   "size": 207360,
+   "sha256": "cd289b7b9dd4739f982fc140c66d13076c5c2c6222f3430d09ca5d2765f1e2fe"
+  },
+  "PSXDOOM/SNDMAPS1/MAP10.LCD": {
+   "size": 184160,
+   "sha256": "1740697f8377ac3d40552a159ec506be38bfd962d3efdd46f7448cc3d31f46c4"
+  },
+  "PSXDOOM/SNDMAPS1/MAP11.LCD": {
+   "size": 199920,
+   "sha256": "1912cf4680adf445f635e9f0b36b718af27e5f3609ac3bcdddc0f578ac61bc35"
+  },
+  "PSXDOOM/SNDMAPS1/MAP12.LCD": {
+   "size": 183328,
+   "sha256": "137106541bdb3e5f888a663a55fd77b64a7c83ede060633de66f534225d7be04"
+  },
+  "PSXDOOM/SNDMAPS1/MAP13.LCD": {
+   "size": 179056,
+   "sha256": "3414d4b17e465e54c1178f495426007f476cb04bb36b91076493567cffefdd4d"
+  },
+  "PSXDOOM/SNDMAPS1/MAP14.LCD": {
+   "size": 167696,
+   "sha256": "1eb9a742e7db746e4fe2b5415d1be58c180f4c7c3d8ec70de53f73b6efbdade6"
+  },
+  "PSXDOOM/SNDMAPS1/MAP15.LCD": {
+   "size": 180544,
+   "sha256": "d148e664484235033580803cc1a3d6fa476ed9891f19bd1c83935ad33c89eb3a"
+  },
+  "PSXDOOM/SNDMAPS1/MAP16.LCD": {
+   "size": 164176,
+   "sha256": "fd9e26230e3add2d9a9c2194b707ec714dc5e0d0568feb812cb6cd721919954d"
+  },
+  "PSXDOOM/SNDMAPS1/MAP17.LCD": {
+   "size": 170832,
+   "sha256": "d154c57a34193e236f6731b0ca0822923d094ff90f815af343aa96170ad72f12"
+  },
+  "PSXDOOM/SNDMAPS1/MAP18.LCD": {
+   "size": 184160,
+   "sha256": "fecab1f144f46bd9a7591e8ec8f56541c778c8948ed029d24fe0770f4bcf35cc"
+  },
+  "PSXDOOM/SNDMAPS1/MAP19.LCD": {
+   "size": 143312,
+   "sha256": "a450127a3b753404b7a883453f4b96d064079db118094cb0c246d3ea574d3f88"
+  },
+  "PSXDOOM/SNDMAPS1/MAP20.LCD": {
+   "size": 229824,
+   "sha256": "c1b7c09e30cc589307fa7b66813bc4a8ea28271e80c929b42d0315d00a9a172d"
+  },
+  "PSXDOOM/SNDMAPS2/MAP21.LCD": {
+   "size": 152304,
+   "sha256": "ae77eb1dd87679fd58787b9a7e97b72d1301d9acf4e9187aba417ba9081f82da"
+  },
+  "PSXDOOM/SNDMAPS2/MAP22.LCD": {
+   "size": 201680,
+   "sha256": "e960709737a151ebdb797accd97d1d16ed46e554db265594358d5b84e74e9a75"
+  },
+  "PSXDOOM/SNDMAPS2/MAP23.LCD": {
+   "size": 160832,
+   "sha256": "081af3ff4c5edd25ad115cb9c3bca1a18d6311fe1754f373adb7a81550ebf777"
+  },
+  "PSXDOOM/SNDMAPS2/MAP24.LCD": {
+   "size": 182544,
+   "sha256": "7aa9570b6b449cdf76f759e22b90d1dfaced8c9e78164a4167968d26d969d152"
+  },
+  "PSXDOOM/SNDMAPS2/MAP25.LCD": {
+   "size": 184032,
+   "sha256": "ccd8951cb26ed892ab0cedd3ca456b8911f88bab3d0359c62ee9d7683786d9cc"
+  },
+  "PSXDOOM/SNDMAPS2/MAP26.LCD": {
+   "size": 194800,
+   "sha256": "42a926b909cd9ee8d1237b666eb8686021ad48ba74fe42c61136718482bc2eb2"
+  },
+  "PSXDOOM/SNDMAPS2/MAP27.LCD": {
+   "size": 175424,
+   "sha256": "8ccd13c91e7bc6e8c3d328cfac6a9fbad5535d0abff662553f0c00c690b80e7d"
+  },
+  "PSXDOOM/SNDMAPS2/MAP28.LCD": {
+   "size": 165232,
+   "sha256": "2013d67d8bbe813c6d8e624445ab5da06a625623c1d5e1cb4730c663d2b3ed94"
+  },
+  "PSXDOOM/SNDMAPS2/MAP29.LCD": {
+   "size": 231712,
+   "sha256": "d602bd418ed39a3d769a14e66d7083e601ef5f20dfd839dfe724ab8b7e8a2ec3"
+  },
+  "PSXDOOM/SNDMAPS2/MAP30.LCD": {
+   "size": 167568,
+   "sha256": "f74e57a99dedde1d7c6014322d916dcc114a6c3381c9c418af5471c0ba86611a"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV30.LCD": {
+   "size": 141792,
+   "sha256": "c536a6de455a8d5d412ae9b839fb6be82d427ee846926c449ca9e5fac04e9647"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV26.LCD": {
+   "size": 89376,
+   "sha256": "b2a15e6672605261617f943b4e52b579e25a07116c7c09162db9b4521c0684d9"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV29.LCD": {
+   "size": 115008,
+   "sha256": "9f9d861ca7ae7bfc116fa718149940939bcb7a43e1034c722ffea733dc4ecb61"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV24.LCD": {
+   "size": 88192,
+   "sha256": "4e06e2f841be5b1d3a731515045975876403cc1a41a51193e5a99a7bdd5a0aa6"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV22.LCD": {
+   "size": 69600,
+   "sha256": "b5532538fb50776f41f705cfdef39154a34a558610324e31ef9be849b2f28848"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV27.LCD": {
+   "size": 109408,
+   "sha256": "997e8640ad65e9a8e1732477a3e62cb0cd90b4ad5675246fc7e8e914b2c342d8"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV23.LCD": {
+   "size": 83424,
+   "sha256": "fa8b3033b4c589cb5d64eef3d5f9cc2694d62159610c85a1b77304682b6e4ca9"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV28.LCD": {
+   "size": 111120,
+   "sha256": "eb059bf632911fe089e91c46b2eb311279f86d5066ee6d8ba53f7d06178a8ba2"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV25.LCD": {
+   "size": 97808,
+   "sha256": "655d6a938d381aa24d37f1179fce03255268d1aaa920fd232ecee7b45c27ee90"
+  },
+  "PSXDOOM/SNDMAPS3/MUSLEV21.LCD": {
+   "size": 105632,
+   "sha256": "6b4e8d9dc627876aa0ffcb847c6bc9a5c266a30ecf16f450967345d9263504d0"
+  },
+  "PSXDOOM/SNDMAPS3/MAP60.LCD": {
+   "size": 425904,
+   "sha256": "27f47dfafbb863299afd37612989399244817bc596c0edb67716b98063cd50e6"
+  }
+ }
+}
